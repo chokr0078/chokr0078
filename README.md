@@ -1,6 +1,6 @@
 # 안녕하세요, 조경래입니다
 
-웹소설과 역사소설을 쓰는 소설가입니다. 광고와 제휴 프로그램이 깔리는 게 싫어서, 제가 쓸 윈도 프로그램을 AI로 직접 만들기 시작했습니다.
+광고와 제휴 프로그램이 깔리는 게 싫어서, 제가 쓸 윈도 프로그램을 AI로 직접 만들기 시작했습니다.
 
 | 프로그램 | 하는 일 |
 |---|---|
@@ -20,7 +20,7 @@
 
 # Hello, I'm Cho Kyoung Rae
 
-I'm a Korean novelist. I write web novels and historical fiction. I was tired of ads and bundled software, so I started making my own Windows programs with AI.
+I was tired of ads and bundled software, so I started making my own Windows programs with AI.
 
 | Program | What it does |
 |---|---|
