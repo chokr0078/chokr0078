@@ -18,7 +18,7 @@
 
 ---
 
-# Hello, this is Yeonjangtong
+# Hello, welcome to my toolbox
 
 I was tired of ads and bundled software, so I started making my own Windows programs with AI.
 
@@ -34,4 +34,4 @@ I was tired of ads and bundled software, so I started making my own Windows prog
 - The source code is available under the MIT License.
 - If you find a bug, please open an issue in that program's repository.
 
-You can read more about the programs at [Yeonjangtong](https://tools.chokyoungrae.com/en/), and about my novels and books at [chokyoungrae.com](https://chokyoungrae.com/en/).
+You can read more about the programs on [my toolbox site](https://tools.chokyoungrae.com/en/), and about my novels and books at [chokyoungrae.com](https://chokyoungrae.com/en/).
