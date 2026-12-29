@@ -1,3 +1,5 @@
+# 안녕하세요, 여기는 연장통입니다
+
 광고와 제휴 프로그램이 깔리는 게 싫어서, 제가 쓸 윈도 프로그램을 AI로 직접 만들기 시작했습니다.
 
 | 프로그램 | 하는 일 |
@@ -15,6 +17,8 @@
 프로그램 소개와 AI 활용글은 [연장통](https://tools.chokyoungrae.com)에, 소설과 책 이야기는 [chokyoungrae.com](https://chokyoungrae.com)에 있습니다.
 
 ---
+
+# Hello, this is Yeonjangtong
 
 I was tired of ads and bundled software, so I started making my own Windows programs with AI.
 
