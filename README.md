@@ -16,4 +16,22 @@
 
 프로그램 소개와 AI 활용글은 [연장통](https://tools.chokyoungrae.com)에, 소설과 책 이야기는 [chokyoungrae.com](https://chokyoungrae.com)에 있습니다.
 
-**English** — I'm Cho Kyoung Rae, a Korean novelist. I build small Windows tools with AI for my own use and share them here: free, ad-free and open source (MIT). See [the tools in English](https://tools.chokyoungrae.com/en/).
+---
+
+# Hello, I'm Cho Kyoung Rae
+
+I'm a Korean novelist. I write web novels and historical fiction. I was tired of ads and bundled software, so I started making my own Windows programs with AI.
+
+| Program | What it does |
+|---|---|
+| [DapumZip](https://tools.chokyoungrae.com/en/tools/dapumzip/) | An archive program that lets you edit files inside a zip without extracting it |
+| [Simple Player](https://tools.chokyoungrae.com/en/tools/simpleplayer/) | A video player that starts playing as soon as you click a file |
+| [RoadDNS](https://tools.chokyoungrae.com/en/tools/roaddns/) | An encrypted DNS program that makes it harder to see which sites you visit |
+| [WinDic](https://tools.chokyoungrae.com/en/tools/windic/) | A dictionary program that searches many MDict dictionaries at once |
+| [Four Folder Explorer](https://tools.chokyoungrae.com/en/tools/four-folder/) | A file manager that shows up to four folders side by side in one window |
+
+- All of them are free and have no ads. You can use them at home, at work, at school or in government offices.
+- The source code is available under the MIT License.
+- If you find a bug, please open an issue in that program's repository.
+
+You can read more about the programs at [Yeonjangtong](https://tools.chokyoungrae.com/en/), and about my novels and books at [chokyoungrae.com](https://chokyoungrae.com/en/).
