@@ -9,6 +9,7 @@
 | [열리길](https://github.com/chokr0078/roaddns) | 어느 사이트에 접속하는지 알아보기 어렵게 하는 암호화 DNS 프로그램 |
 | [윈딕](https://github.com/chokr0078/windic) | 여러 MDict 사전을 한꺼번에 검색하는 사전 프로그램 |
 | [4폴더 탐색기](https://github.com/chokr0078/four-folder) | 한 창에서 폴더를 넷까지 나란히 여는 파일 관리자 |
+| [심플찾기](https://github.com/chokr0078/simple-find) | 문서 안에 적힌 글을 컴퓨터 전체에서 찾는 프로그램 |
 
 - 모두 무료이고 광고가 없습니다. 개인, 회사, 학교, 관공서 어디서나 쓸 수 있습니다.
 - 소스는 MIT 라이선스로 공개합니다.
@@ -29,6 +30,7 @@ I was tired of ads and bundled software, so I started making my own Windows prog
 | [RoadDNS](https://tools.chokyoungrae.com/en/tools/roaddns/) | An encrypted DNS program that makes it harder to see which sites you visit |
 | [WinDic](https://tools.chokyoungrae.com/en/tools/windic/) | A dictionary program that searches many MDict dictionaries at once |
 | [Four Folder Explorer](https://tools.chokyoungrae.com/en/tools/four-folder/) | A file manager that shows up to four folders side by side in one window |
+| [Simple Find](https://tools.chokyoungrae.com/en/tools/simple-find/) | A program that finds text inside the documents on your computer |
 
 - All of them are free and have no ads. You can use them at home, at work, at school or in government offices.
 - The source code is available under the MIT License.
