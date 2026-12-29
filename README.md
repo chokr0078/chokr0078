@@ -1,4 +1,4 @@
-# 안녕하세요, 여기는 연장통입니다
+# 안녕하세요, 여기는 연장통(= 툴박스)입니다
 
 광고와 제휴 프로그램이 깔리는 게 싫어서, 제가 쓸 윈도 프로그램을 AI로 직접 만들기 시작했습니다.
 
@@ -18,7 +18,7 @@
 
 ---
 
-# Hello, welcome to my toolbox
+# Hello, this is Toolbox (= Yeonjangtong)
 
 I was tired of ads and bundled software, so I started making my own Windows programs with AI.
 
@@ -34,4 +34,4 @@ I was tired of ads and bundled software, so I started making my own Windows prog
 - The source code is available under the MIT License.
 - If you find a bug, please open an issue in that program's repository.
 
-You can read more about the programs on [my toolbox site](https://tools.chokyoungrae.com/en/), and about my novels and books at [chokyoungrae.com](https://chokyoungrae.com/en/).
+You can read more about the programs on [the Toolbox site](https://tools.chokyoungrae.com/en/), and about my novels and books at [chokyoungrae.com](https://chokyoungrae.com/en/).
